@@ -4,11 +4,11 @@
 
 print("--- ¡BIENVENIDO AL JUEGO! ---")
 
-# 1. Ingresar opciones (Convertimos a minúsculas para evitar errores si escriben diferente)
+# 1. Ingresar opciones
 jugador1 = input("Jugador 1 - Ingresa tu opción (Piedra, Papel o Tijera): ").strip().lower()
 jugador2 = input("Jugador 2 - Ingresa tu opción (Piedra, Papel o Tijera): ").strip().lower()
 
-# Lista de opciones válidas para validar que no escriban cualquier cosa
+# Lista de opciones válidas
 opciones_validas = ["piedra", "papel", "tijera"]
 
 if jugador1 not in opciones_validas or jugador2 not in opciones_validas:
